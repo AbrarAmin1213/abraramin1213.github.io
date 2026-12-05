@@ -1,5 +1,5 @@
 {
-  "android": { "latest": "1.0.7", "minimum": "1.0.3" },
+  "android": { "latest": "1.0.8", "minimum": "1.0.3" },
   "ios": { "latest": "1.0.0", "minimum": "1.0.0", "url": "" },
-  "message": ""
+  "message": "Winter Festival is here! Catch snowflakes, win winter themes, and earn more coins."
 }

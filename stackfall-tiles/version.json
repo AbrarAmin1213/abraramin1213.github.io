@@ -1,5 +1,5 @@
 {
-  "android": { "latest": "1.0.11", "minimum": "1.0.8" },
+  "android": { "latest": "1.0.12", "minimum": "1.0.8" },
   "ios": { "latest": "1.0.0", "minimum": "1.0.0", "url": "" },
-  "message": ""
+  "message": "Winter Festival is here! Match tiles to catch snowflakes and win winter themes."
 }
