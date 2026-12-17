@@ -1,6 +1,6 @@
 {
   "games": [
-    { "id": "santa", "name": "Santa's Farm Shop", "pitch": "Harvest, bake and sell for Christmas, then grow a village that never ends.", "android": "com.santas.farmshop", "ios": "", "live": false },
+    { "id": "santa", "name": "Santa's Farm Shop", "pitch": "Harvest, bake and sell for Christmas, then grow a village that never ends.", "android": "com.santas.farmshop", "ios": "", "live": true },
     { "id": "tiles", "name": "Stackfall Tiles", "pitch": "Tap three matching tiles to clear the stack. Calm, clever triple match.", "android": "com.stackfall.tiles", "ios": "6841330603", "live": true },
     { "id": "blocks", "name": "Stackfall Blocks", "pitch": "Drop blocks, fill rows and columns, chain combos. Quick to learn.", "android": "com.stackfall.blocks", "ios": "6841314154", "live": true },
     { "id": "panpong", "name": "Pan Pong", "pitch": "Tilt the pans, bounce the ball and pot it in the cup. A trickshot puzzle.", "android": "com.pan.pong", "ios": "6846135351", "live": true },
