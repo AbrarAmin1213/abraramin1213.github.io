@@ -1,0 +1,9 @@
+{
+  "capEnabled": true,
+  "capLevels": 15,
+  "capAdBonus": 3,
+  "capPercent": 50,
+  "capSkipsRemoveAds": true,
+  "dailyEnabled": true,
+  "dailyHintReward": 1
+}
